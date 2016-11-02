@@ -1,5 +1,3 @@
-# Offline mode
-
 You can put the adjust SDK in offline mode to suspend transmission to our servers while retaining tracked data to be sent 
 later. When in offline mode, all information is saved in a file, so be careful not to trigger too many events while in offline 
 mode.

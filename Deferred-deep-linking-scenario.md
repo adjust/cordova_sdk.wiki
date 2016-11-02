@@ -1,5 +1,3 @@
-# Deferred deep linking scenario
-
 While deferred deep linking is not supported out of the box on Android and iOS, our adjust SDK makes it possible.
  
 In order to get info about the URL content in a deferred deep linking scenario, you should set a callback method on the 

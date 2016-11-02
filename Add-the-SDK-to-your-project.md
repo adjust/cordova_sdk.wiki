@@ -1,5 +1,3 @@
-# Add the SDK to your project
-
 You can download our SDK directly as the plugin from `npm` repository. In order to do that, just execute this command in your 
 project folder:
 

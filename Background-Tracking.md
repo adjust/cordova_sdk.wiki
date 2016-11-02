@@ -1,5 +1,3 @@
-# Background tracking
-
 The default behaviour of the adjust SDK is to **pause sending HTTP requests while the app is in the background**. You can 
 change this in your `AdjustConfig` instance by calling `setSendInBackground` method:
 

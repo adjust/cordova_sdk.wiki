@@ -1,5 +1,3 @@
-# Deep linking on iOS 9 and later
-
 Starting from **iOS 9**, Apple has introduced suppressed support for old style deep linking with custom URL schemes like 
 described above in favour of `universal links`. If you want to support deep linking in your app for iOS 9 and higher, you need 
 to add support for universal links handling.

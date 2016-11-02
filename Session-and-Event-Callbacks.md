@@ -1,5 +1,3 @@
-# Session and event callbacks
-
 You can register a callback to be notified of successful and failed tracked events and/or sessions.
 
 Follow the same steps as for attribution callback to implement the following callback function for successfully tracked 

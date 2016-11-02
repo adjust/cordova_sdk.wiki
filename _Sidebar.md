@@ -1,10 +1,6 @@
-**Summary**
-* [Home][home-en]
-* [Example App][example-app-en]
-* [License](license-en)
+**[Home][home-en]**
 
 **Basic Integration**
-* [Get the SDK][sdk-get-en]
 * [Add the SDK to your project][Add-the-SDK-to-your-project]
 * [Integrate the SDK into your app][Integrating-the-SDK-into-your-app]
 * [Adjust logging][Add-the-SDK-to-your-project]
@@ -38,10 +34,7 @@
   * [Reattribution via deep links][deeplinking-reattribution-en]
 
 [home-en]: https://github.com/adjust/cordova_sdk/wiki/home
-[example-app-en]: https://github.com/adjust/cordova_sdk/wiki/example-app-en
-[license-en]: https://github.com/adjust/cordova_sdk/wiki/license-en
 
-[sdk-get-en]: https://github.com/adjust/cordova_sdk/wiki/sdk-get-en
 [Add-the-SDK-to-your-project]: https://github.com/adjust/cordova_sdk/wiki/Add-the-SDK-to-your-project
 [Integrating-the-SDK-into-your-app]: https://github.com/adjust/cordova_sdk/wiki/Integrating-the-SDK-into-your-app
 [Add-the-SDK-to-your-project]: https://github.com/adjust/cordova_sdk/wiki/Add-the-SDK-to-your-project

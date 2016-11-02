@@ -1,5 +1,3 @@
-# Disable tracking
-
 You can disable the adjust SDK from tracking by invoking the method `setEnabled` of the `Adjust` instance with the enabled 
 parameter as `false`. This setting is **remembered between sessions**, but it can only be activated after the first session.
 

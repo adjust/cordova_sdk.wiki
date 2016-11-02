@@ -1,5 +1,3 @@
-# Standard deep linking scenario
-
 Standard deep linking scenario is a platform specific feature and in order to support it, you need to add some additional 
 settings to your app. If your user already has the app installed and hits the tracker URL with deep link information in it, 
 your application will be opened and the content of the deep link will be sent to your app so that you can parse it and decide 

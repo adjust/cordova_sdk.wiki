@@ -1,5 +1,3 @@
-# Revenue tracking
-
 If your users can generate revenue by tapping on advertisements or making In-App Purchases, then you can track those revenues 
 with events. Let's say a tap is worth €0.01. You could track the revenue event like this:
 

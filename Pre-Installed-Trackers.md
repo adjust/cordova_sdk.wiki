@@ -1,5 +1,3 @@
-# Pre-installed trackers
-
 If you want to use the adjust SDK to recognize users that found your app pre-installed on their device, follow these steps.
 
 1. Create a new tracker in your [dashboard].

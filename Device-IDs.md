@@ -1,5 +1,3 @@
-# Device IDs
-
 Certain services (such as Google Analytics) require you to coordinate Device and Client IDs in order to prevent duplicate
 reporting.
 

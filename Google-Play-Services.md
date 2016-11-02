@@ -1,5 +1,3 @@
-# Google Play Services
-
 Since the 1st of August of 2014, apps in the Google Play Store must use the [Google Advertising ID][google-ad-id] to uniquely 
 identify each device. To allow the adjust SDK to use the Google Advertising ID, you must integrate the 
 [Google Play Services][google-play-services].

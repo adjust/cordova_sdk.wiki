@@ -1,5 +1,3 @@
-# Deep linking on Android & iOS 8 and earlier
-
 To support deep linking handling in your app for Android and iOS 8 and earlier versions, you can use the `Custom URL Scheme` 
 plugin which can be found [here][custom-url-scheme].
 

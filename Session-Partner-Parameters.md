@@ -1,5 +1,3 @@
-# Session partner parameters
-
 In the same way that there are [session callback parameters][session-Callback-Parameters] that are sent for every event or
 session of the adjust SDK, there are also session partner parameters.
 

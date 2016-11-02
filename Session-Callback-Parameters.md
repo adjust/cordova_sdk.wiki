@@ -1,5 +1,3 @@
-# Session callback parameters
-
 The same callback parameters that are registered for [events][Callback-Parameters] can be also saved to be sent in every
 event or session of the adjust SDK.
 

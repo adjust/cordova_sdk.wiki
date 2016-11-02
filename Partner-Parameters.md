@@ -1,5 +1,3 @@
-# Partner parameters
-
 Similarly to the callback parameters mentioned above, you can also add parameters that adjust will transmit to the network 
 partners of your choice. You can activate these networks in your adjust dashboard.
 

@@ -1,5 +1,3 @@
-# Reattribution via deep links
-
 Adjust enables you to run re-engagement campaigns by using deep links. For more information on this, please check our 
 [official docs][reattribution-with-deeplinks].
 

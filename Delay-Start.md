@@ -1,5 +1,3 @@
-# Delay start
-
 Delaying the start of the adjust SDK allows your app some time to obtain session parameters, such as unique identifiers, to
 be sent on install.
 

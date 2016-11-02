@@ -1,5 +1,3 @@
-# Revenue deduplication
-
 You can also add an optional transaction ID to avoid tracking duplicate revenues. The last ten transaction IDs are remembered, 
 and revenue events with duplicate transaction IDs are skipped. This is especially useful for In-App Purchase tracking. You can 
 see an example below.

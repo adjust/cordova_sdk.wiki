@@ -1,5 +1,3 @@
-# Adjust Logging
-
 You can increase or decrease the amount of logs you see in tests by calling `setLogLevel` on your `AdjustConfig` instance with 
 one of the following parameters:
 

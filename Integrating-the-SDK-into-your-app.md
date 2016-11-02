@@ -1,5 +1,3 @@
-# Integrating the SDK into your app
-
 The adjust SDK automatically registers with the Cordova events `deviceready`, `resume` and `pause`.
 
 In your `index.js` file after you have received the `deviceready` event, add the following code to initialize the adjust SDK:

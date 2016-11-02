@@ -1,5 +1,3 @@
-# Session parameters
-
 Some parameters are saved to be sent in every event and session of the adjust SDK. Once you have added any of these
 parameters, you don't need to add them every time, since they will be saved locally. If you add the same parameter twice,
 there will be no effect.
