@@ -32,8 +32,8 @@
   * [Deep linking on iOS 9 and later][deeplinking-ios-new-en]
   * [Deferred deep linking scenario][Deferred-deep-linking-scenario]
   * [Reattribution via deep links][deeplinking-reattribution-en]
+  
 
-[home-en]: https://github.com/adjust/cordova_sdk/wiki/home
 [示例应用]: https://github.com/adjust/cordova_sdk/wiki/示例应用
 
 [Add-the-SDK-to-your-project]: https://github.com/adjust/cordova_sdk/wiki/Add-the-SDK-to-your-project

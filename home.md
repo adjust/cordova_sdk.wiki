@@ -50,7 +50,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 [adjust-com]:               https://www.adjust.com
-[ch-pages]:                 https://github.com/adjust/cordova_sdk/wiki/home-ch
-[ja-pages]:                 https://github.com/adjust/cordova_sdk/wiki/home-ja
-[ko-pages]:                 https://github.com/adjust/cordova_sdk/wiki/home-ko
+[ch-pages]:                 https://github.com/adjust/cordova_sdk/wiki/Home-ch
+[ja-pages]:                 https://github.com/adjust/cordova_sdk/wiki/Home-ja
+[ko-pages]:                 https://github.com/adjust/cordova_sdk/wiki/Home-ko
 [example]:      http://github.com/adjust/ios_sdk/tree/master/examples

@@ -3,7 +3,7 @@
 **Basic Integration**
 * [Add the SDK to your project][Add-the-SDK-to-your-project]
 * [Integrate the SDK into your app][Integrating-the-SDK-into-your-app]
-* [Adjust logging][Add-the-SDK-to-your-project]
+* [Adjust logging][Adjust-Logging]
 * [Google Play Services][Google-Play-Services]
 
 **Additional Features**
@@ -37,7 +37,7 @@
 
 [Add-the-SDK-to-your-project]: https://github.com/adjust/cordova_sdk/wiki/Add-the-SDK-to-your-project
 [Integrating-the-SDK-into-your-app]: https://github.com/adjust/cordova_sdk/wiki/Integrating-the-SDK-into-your-app
-[Add-the-SDK-to-your-project]: https://github.com/adjust/cordova_sdk/wiki/Add-the-SDK-to-your-project
+[Adjust-Logging]: https://github.com/adjust/cordova_sdk/wiki/Adjust-Logging
 [Google-Play-Services]: https://github.com/adjust/cordova_sdk/wiki/Google-Play-Services
 
 [Event-Tracking]: https://github.com/adjust/cordova_sdk/wiki/Event-Tracking
