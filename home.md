@@ -1,10 +1,10 @@
 [<img src="https://www.emojibase.com/resources/img/emojis/apple/x1f1e8-1f1f3.png.pagespeed.ic.JY02rF2uXX.png">][ch-pages]
 [<img src="https://www.emojibase.com/resources/img/emojis/apple/x1f1f0-1f1f7.png.pagespeed.ic.Lzu73cU761.png">][ko-pages]
-[<img src="https://www.emojibase.com/resources/img/emojis/apple/x1f1ef-1f1f5.png.pagespeed.ic.zIfyLNol1d.png">][jp-pages]
+[<img src="https://www.emojibase.com/resources/img/emojis/apple/x1f1ef-1f1f5.png.pagespeed.ic.zIfyLNol1d.png">][ja-pages]
 
 ![](https://www.adjust.com/assets/downloads/og_banner.png)
 
-This is the Cordova SDK of adjust™. You can read more about adjust™ at [adjust.com].
+This is the Cordova SDK of adjust™. You can read more about adjust™ at [adjust.com][adjust-com].
 
 N.B. At the moment, SDK 4.10.1 for Cordova supports Android platform version `4.0.0 and higher` and iOS platform version 
 `3.0.0 and higher`. Windows platform is **not supported** at the moment.
@@ -49,6 +49,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+[adjust-com]:               https://www.adjust.com
 [ch-pages]:                 https://github.com/adjust/cordova_sdk/wiki/home-ch
 [ja-pages]:                 https://github.com/adjust/cordova_sdk/wiki/home-ja
 [ko-pages]:                 https://github.com/adjust/cordova_sdk/wiki/home-ko
