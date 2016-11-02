@@ -1,4 +1,4 @@
-<p style="text-align: right;">[<img src="https://www.emojibase.com/resources/img/emojis/apple/x1f1e8-1f1f3.png.pagespeed.ic.JY02rF2uXX.png">][ch-pages]</p>
+<p style="text-align: right;">[<img src="https://www.emojibase.com/resources/img/emojis/apple/x1f1e8-1f1f3.png.pagespeed.ic.JY02rF2uXX.png">]</p>[ch-pages]
 
 ![](https://www.adjust.com/assets/downloads/og_banner.png)
 
