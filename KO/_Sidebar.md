@@ -41,7 +41,7 @@
 
 [Add-the-SDK-to-your-project]: https://github.com/adjust/cordova_sdk/wiki/번역버전입니다
 [Integrating-the-SDK-into-your-app]: https://github.com/adjust/cordova_sdk/wiki/앱에-SDK를-탑재해주세요
-[Add-the-SDK-to-your-project]: https://github.com/adjust/cordova_sdk/wiki/Adjust-Logging
+[Adjust-Logging]: https://github.com/adjust/cordova_sdk/wiki/Adjust-Logging
 [Google-Play-Services]: https://github.com/adjust/cordova_sdk/wiki/Google-Play-Services
 
 [Event-Tracking]: https://github.com/adjust/cordova_sdk/wiki/이벤트-트래킹
