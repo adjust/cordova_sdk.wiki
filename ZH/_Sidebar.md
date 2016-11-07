@@ -3,7 +3,7 @@
 **基本集成**
 * [翻译如下][Add-the-SDK-to-your-project]
 * [集成SDK至您的应用][Integrating-the-SDK-into-your-app]
-* [Adjust日志][Add-the-SDK-to-your-project]
+* [Adjust日志][Adjust-Logging]
 * [Google Play服务][Google-Play-Services]
 
 **附加功能**
@@ -41,7 +41,7 @@
 
 [Add-the-SDK-to-your-project]: https://github.com/adjust/cordova_sdk/wiki/翻译如下
 [Integrating-the-SDK-into-your-app]: https://github.com/adjust/cordova_sdk/wiki/集成SDK至您的应用
-[Add-the-SDK-to-your-project]: https://github.com/adjust/cordova_sdk/wiki/Adjust日志
+[Adjust-Logging]: https://github.com/adjust/cordova_sdk/wiki/Adjust日志
 [Google-Play-Services]: https://github.com/adjust/cordova_sdk/wiki/Google-Play服务
 
 [Event-Tracking]: https://github.com/adjust/cordova_sdk/wiki/事件跟踪

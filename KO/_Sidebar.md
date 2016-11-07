@@ -1,9 +1,9 @@
 **[홈][home]**
 
 **Basic Integration**
-* [번역버전입니다][앱에 SDK를 탑재해주세요]
-* [앱에 SDK를 탑재해주세요][앱에 SDK를 탑재해주세요]
-* [Adjust logging][앱에 SDK를 탑재해주세요]
+* [번역버전입니다][Add-the-SDK-to-your-project]
+* [앱에 SDK를 탑재해주세요][Integrating-the-SDK-into-your-app]
+* [Adjust logging][Adjust-Logging]
 * [Google Play Services][Google-Play-Services]
 
 **Additional Features**
@@ -47,10 +47,10 @@
 [Event-Tracking]: https://github.com/adjust/cordova_sdk/wiki/이벤트-트래킹
 [Revenue-Tracking]: https://github.com/adjust/cordova_sdk/wiki/매출-트래킹
 [Revenue-Deduplication]: https://github.com/adjust/cordova_sdk/wiki/매출-중복제거
-[In-App-Purchase-Verification]: https://github.com/adjust/cordova_sdk/wiki/인앱 구매 검증
-[Callback-Parameters]: https://github.com/adjust/cordova_sdk/wiki/콜백 파라메터
-[Partner-Parameters]: https://github.com/adjust/cordova_sdk/wiki/파트너 파라메터
-[Session-Parameters]: https://github.com/adjust/cordova_sdk/wiki/세션 파라메터
+[In-App-Purchase-Verification]: https://github.com/adjust/cordova_sdk/wiki/인앱-구매-검증
+[Callback-Parameters]: https://github.com/adjust/cordova_sdk/wiki/콜백-파라메터
+[Partner-Parameters]: https://github.com/adjust/cordova_sdk/wiki/파트너-파라메터
+[Session-Parameters]: https://github.com/adjust/cordova_sdk/wiki/세션-파라메터
 [session-Callback-Parameters]: https://github.com/adjust/cordova_sdk/wiki/세션-콜백-파라메터
 [session-Partner-Parameters]: https://github.com/adjust/cordova_sdk/wiki/세션-파트너-파라메터
 [Delay-Start]: https://github.com/adjust/cordova_sdk/wiki/Delay-Start
