@@ -54,6 +54,6 @@ SOFTWARE.
 
 [adjust-com]:               https://www.adjust.com
 [ch-pages]: https://github.com/adjust/cordova_sdk/wiki/主页
-[ja-pages]:                 https://github.com/adjust/cordova_sdk/wiki/adjust-Cordova-SDK-%E6%97%A5%E6%9C%AC%E8%AA%9E
+[ja-pages]:                 https://github.com/adjust/cordova_sdk/wiki/ホーム
 [ko-pages]:                 https://github.com/adjust/cordova_sdk/wiki/adjust-Cordova-SDK-%ED%95%9C%EA%B5%AD%EC%96%B4
 [example]:      http://github.com/adjust/ios_sdk/tree/master/examples
