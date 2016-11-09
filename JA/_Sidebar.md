@@ -3,7 +3,7 @@
 **基本的な統合**
 * [こちらは翻訳版です][Add-the-SDK-to-your-project]
 * [アプリにSDKを実装する][Integrating-the-SDK-into-your-app]
-* [Adjustログ][Add-the-SDK-to-your-project]
+* [Adjustログ][Adjust-Logging]
 * [Google Playサービス][Google-Play-Services]
 
 **追加機能**
@@ -42,7 +42,7 @@
 
 [Add-the-SDK-to-your-project]: https://github.com/adjust/cordova_sdk/wiki/こちらは翻訳版です
 [Integrating-the-SDK-into-your-app]: https://github.com/adjust/cordova_sdk/wiki/アプリにSDKを実装する
-[Add-the-SDK-to-your-project]: https://github.com/adjust/cordova_sdk/wiki/Adjustログ
+[Adjust-Logging]: https://github.com/adjust/cordova_sdk/wiki/Adjustログ
 [Google-Play-Services]: https://github.com/adjust/cordova_sdk/wiki/Google-Playサービス
 
 [Event-Tracking]: https://github.com/adjust/cordova_sdk/wiki/イベントトラッキング
